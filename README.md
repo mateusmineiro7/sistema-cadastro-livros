@@ -10,10 +10,8 @@ permitindo cadastrar, visualizar e pesquisar registros.
 - Pesquisa: Busca de livros pelo nome, informando se o registro foi encontrado.
 
 # Organização dos arquivos
-
-| Arquivo | Responsabilidade |
-- `main.py` | Arquivo principal do sistema e gerenciamento do menu.
-- `pesquisa.py` | Implementação da funcionalidade de pesquisa de livros. 
+ `main.py` | Arquivo principal do sistema e gerenciamento do menu.
+ `pesquisa.py` | Implementação da funcionalidade de pesquisa de livros. 
 
 # Tecnologias
 - Python
